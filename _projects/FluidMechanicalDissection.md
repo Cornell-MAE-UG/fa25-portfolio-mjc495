@@ -45,7 +45,7 @@ Gurjot – Actuator Disk Analysis: Modeled the turbine as an actuator disk, appl
 Sean – Mechanical Power Transmission: Explained torque generation, the relationship between gear ratio, angular velocity, and torque, and how the crankshaft converts rotational motion into walking motion.
 
 ---
-"Teardown video"
+"Teardown" video
 
 <div style="max-width: 800px; margin: auto;">
     <iframe
