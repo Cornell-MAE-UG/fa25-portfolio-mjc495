@@ -14,7 +14,7 @@ Our group worked to construct a strandbeest; a wind powered walker featuring a t
 
 ---
 Member Breakdown:
----
+
 
 
 ---
