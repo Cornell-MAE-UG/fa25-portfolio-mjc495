@@ -12,7 +12,9 @@ image: /assets/images/strandbeest.png
 Our group worked to construct a strandbeest; a wind powered walker featuring a turbine that converts the energy of incoming airflow to crankshaft rotation and walking motion through a mechanical linkage.
 
 
-
+---
+Member Breakdown:
+---
 
 
 ---
