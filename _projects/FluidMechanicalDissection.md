@@ -11,6 +11,10 @@ image: /assets/images/strandbeest.png
 
 Our group worked to construct a strandbeest; a wind powered walker featuring a turbine that converts the energy of incoming airflow to crankshaft rotation and walking motion through a mechanical linkage.
 
+
+
+
+
 ---
 
 
@@ -39,17 +43,19 @@ Gurjot – Actuator Disk Analysis: Modeled the turbine as an actuator disk, appl
 Sean – Mechanical Power Transmission: Explained torque generation, the relationship between gear ratio, angular velocity, and torque, and how the crankshaft converts rotational motion into walking motion.
 
 ---
+"Teardown video"
 
 <div style="max-width: 800px; margin: auto;">
     <iframe
         style="width: 100%; aspect-ratio: 16/9;"
-        src="https://www.youtube.com/embed/VpDU-09LhZyo"
+        src="https://www.youtube.com/embed/pDU-09LhZyo"
         frameborder="0"
         allowfullscreen>
     </iframe>
 </div>
 
 ---
+Fluid Mechanical Dissection
 
 <div style="max-width: 800px; margin: auto;">
     <iframe
